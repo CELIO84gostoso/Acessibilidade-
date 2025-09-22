@@ -1,23 +1,37 @@
 document.addEventListener('DOMContentLoaded', function(){
-    const botaoDEAcessibilidade = document.getElementById('botao-Acessibilidade');
-    const OpçoesDeAcessiblidade = document.getElementById('Opçoes-Acessibilidade');
+const botaoDeAcessibilidade = document.getElementById('Botao-Acessibilidade');
+const opçoesDeAcessibilidade = document.getElementById('Opçoes-Acessibilidade');
 
-    botaoDEAcessibilidade.addEventListener('click', function(){
-        botaoDEAcessibilidade.classList.toggle('rotacao-botao')
-    }
-    
-    const aumentaFonteBotao = document.getElementById('Aumentar-Fonte');
-    const diminuiFonteBotao = document.getElementById('diminuir-Fonte');
+botaoDeAcessibilidade.addEventListener('click', function(){
+botaoDeAcessibilidade.classList.toggle('Rotaçao-Botao')
+opçoesDeAcessibilidade.classList.toggle('Apresenta-Lista')
 
-    let tammanhoAtualFonte = 1;
-
-    aumentaFonteBotao.addEventListener('click', function(){
-        tammanhoAtualFonte += 0,1;
-        document.body.style.fonntsize = `${tammanhoAtualFonte}rem`
-    })
-
-    diminuiFonteBotao.addEventListener('click', function(){
-        tammanhoAtualFonte += 0,1;
-        document.body.style.fonntsize = `${tammanhoAtualFonte}rem`
-    })
+    const botaoSElecionado = botaoDeAcessibilidade.getAttribute('aria-expanded') === 'true';
+    botaoDeAcessibilidade.setAttribute('aria-expanded', !botaoSElecionado)
 })
+
+const aumentaFonteBotao = document.getElementByld('Aumentar-Fonte');
+const diminuiFonteBotao = document.getElementByld('Diminuir-Fonte');
+
+const alternacontraste = doucument.getElementById('Alterna-contraste');
+
+let tamanhoAtualFonte = 1;
+
+aumentaFonteBotao.addEventListener('click', function(){
+tamanhoAtualFonte += 0,1;
+document.body.style.fontSize = `${tamanhoAtualFonte}rem`
+})
+
+diminuiFonteBotao.addEventListener('click', function(){
+tamanhoAtualFonte -= 0,1;
+document.body.style.fontSize = `${tamanhoAtualFonte}rem`
+})
+
+   alternacontraste.addEventListener('click', function(){
+       document.body.classList.toggle('alto-contraste')
+   })
+})
+scrollReveal().reveal('#inicio', {delay: 500});
+scrollReveal().reveal('#tropicalia', {delay: 500});
+scrollReveal().reveal('#galeria', {delay: 500});
+scrollReveal().reveal('#contato', {delay: 500});

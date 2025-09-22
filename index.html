@@ -21,11 +21,12 @@
                 <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
                 <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
             </ul>
-            <div id="Acessibilidade">
+            <div id="Acessibilidade" class="menu-Acessibilidade">
                 <button id="botao-Acessibilidade" class="btn btn-primary fw-bold rotacao-botão">Acessibilidade</button>
                 <div id="opções-Acessibilidade" class="opçoes-Acessibilidade Apresenta Apresenta-lista"> 
-                <button id="Aumentar-Fonte" class="bun-primary fw-bold">A+</button>
-                <button id="Diminuir-Fonte" class="bun-primary fw-bold">A-</button>
+                <button id="Aumentar-Fonte" class="bun-primary fw-bold" aria-label="Aumentar o tamanho da fonte">A+</button>
+                <button id="Diminuir-Fonte" class="bun-primary fw-bold" aria-label="diminuir o tamanho da fonte">A-</button>
+                <button id="Alterna-Contraste" class="bun-primary fw-bold"> <i class="bi bi shadows"></i></button>
                 <div>
             </div>          
         </nav>
@@ -50,8 +51,12 @@
             </div>
         </section>
 
-        <section id="tropicalia" class="my-5 pt-6 secao-tropicalia">
+        <section id="tropicalia" class="my-5 pt-6 secao-tropicalia" tabindex="0" aria-label="seção explicativa sore a tropicália">
             <div class="container d-flex align-items-center ">
+                <div class="col-4 d flex justify-content-center fundo-galeria ">
+                     <img src="img/image (1).png "class="rounded-pill" width="273" height="331"
+                     loading="lazy">
+                </div>
                   <div class="col-5">
                     <h2>O que foi a Tropicália?</h2>
                     <p class="p-2">A Tropicália, também conhecida como Tropicalismo, foi um movimento cultural
@@ -63,7 +68,7 @@
             </div>
         </section>
 
-        <section id="galeria">
+        <section id="galeria" tabindex="0" aria-label="seção de ">
             <h2 class="text-center pt-5">Galeria</h2>
             <div class="container p-3 mt-3 fundo-galeria ">
 
@@ -126,6 +131,7 @@
         <i class="bi bi-tiktok"></i>
         <p class="mt-3">Desenvolvido por Start by Alura. Projeto fictício sem fins comerciais.</p>
     </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/scrollReveal.js/4.0.9/scrollreveal.js"></script>
     <script src="script.js"></script>
 
 </body>
